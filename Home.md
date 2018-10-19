@@ -2,6 +2,13 @@
 ### Tutorials
 * https://www.youtube.com/playlist?list=PLoYCgNOIyGAAzevEST2qm2Xbe3aeLFvLc
 ***
+# Shortcuts
+```
+%userprofile%\.docker
+%userprofile%\AppData\Local\Docker
+%userprofile%\AppData\Local\Docker\log.txt
+```
+***
 ### Usage: docker COMMAND
 ***
 ```
