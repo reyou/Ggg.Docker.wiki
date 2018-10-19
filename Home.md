@@ -307,8 +307,8 @@ Options:
 
 ```
 ***
+### docker build
 ```
-
 Usage:	docker build [OPTIONS] PATH | URL | -
 
 Build an image from a Dockerfile
