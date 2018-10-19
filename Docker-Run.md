@@ -165,3 +165,12 @@ Options:
   -w, --workdir string                 Working directory inside the container
 
 ```
+***
+### Exploring Docker container's file system
+https://stackoverflow.com/questions/20813486/exploring-docker-containers-file-system  
+
+`ImageId`: fdb0a06fa38a 
+```
+docker run -t -i fdb0a06fa38a /bin/bash
+```
+***
