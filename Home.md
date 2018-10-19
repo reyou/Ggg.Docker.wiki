@@ -128,17 +128,15 @@ Options:
 ### Docker Run
 
 Here ee5fab6c500a is `imageId`, and aspnet_hello is `containerName`.
-
 ```
 $ docker ps -a
 -p <host_port>:<container_port>
 $ docker run -p 5004:80 --name aspnet_hello ee5fab6c500a
-
 ```
 Then you can access to app through:  
 * http://localhost:5004/
-```
 
+```
 Usage:	docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
 
 Run a command in a new container
