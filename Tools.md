@@ -12,6 +12,15 @@ Note: the -v /var/run/docker.sock:/var/run/docker.sock option can be used in Lin
 $ docker volume create portainer_data
 $ docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer
 ```
-You'll just need to access the port 9000 of the Docker engine where portainer is running using your browser. 
+```
+$ docker ps -a
+$ docker start 9c1580bba716 (containerID)
+```
+You'll just need to access the port 9000 of the Docker engine where portainer is running using your browser.   
+Sample username password: `admin / password`.
+
+### UI 
+
+![](https://res.cloudinary.com/foodception/image/upload/v1540045590/Ggg.Github/Ggg.Docker/portainer.jpg)
 
 ***
