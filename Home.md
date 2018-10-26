@@ -1,6 +1,9 @@
 ***
 ### Tutorials
-* https://www.youtube.com/playlist?list=PLoYCgNOIyGAAzevEST2qm2Xbe3aeLFvLc
+* Docker Tutorials
+  * https://www.youtube.com/playlist?list=PLoYCgNOIyGAAzevEST2qm2Xbe3aeLFvLc
+* Introduction to Microservices, Docker, and Kubernetes
+  * https://www.youtube.com/watch?v=1xo-0gCVhTU 
 ***
 ### Shortcuts
 ```
