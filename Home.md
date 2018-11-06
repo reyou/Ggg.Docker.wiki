@@ -209,6 +209,7 @@ Options:
 ```
 ***
 ### docker volume
+
 ```
 Manage volumes
 
@@ -218,5 +219,7 @@ Commands:
   ls          List volumes
   prune       Remove all unused local volumes
   rm          Remove one or more volumes
+
+Run 'docker volume COMMAND --help' for more information on a command.
 ```
 ***
