@@ -189,6 +189,7 @@ Options:
 
 ```
 ***
+### docker exec
 ```
 Usage:	docker exec [OPTIONS] CONTAINER COMMAND [ARG...]
 
@@ -205,5 +206,17 @@ Options:
   -u, --user string          Username or UID (format:
                              <name|uid>[:<group|gid>])
   -w, --workdir string       Working directory inside the container
+```
+***
+### docker volume
+```
+Manage volumes
+
+Commands:
+  create      Create a volume
+  inspect     Display detailed information on one or more volumes
+  ls          List volumes
+  prune       Remove all unused local volumes
+  rm          Remove one or more volumes
 ```
 ***
