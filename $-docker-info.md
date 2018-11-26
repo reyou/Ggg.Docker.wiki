@@ -32,7 +32,7 @@ OSType: linux
 Architecture: x86_64
 CPUs: 2
 Total Memory: 3.727GiB
-Name: aozdemir-ubuntu
+Name: ggg-ubuntu
 ID: 7GFG:ZLIH:VLBT:USBT:DNZ2:IM7B:VX6W:25SY:2HIL:LCAY:UNTJ:AQYJ
 Docker Root Dir: /var/lib/docker
 Debug Mode (client): false
