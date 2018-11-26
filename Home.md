@@ -1,17 +1,22 @@
-***
 ### Tutorials
 * Docker Tutorials
   * https://www.youtube.com/playlist?list=PLoYCgNOIyGAAzevEST2qm2Xbe3aeLFvLc
 * Introduction to Microservices, Docker, and Kubernetes
   * https://www.youtube.com/watch?v=1xo-0gCVhTU 
-***
+
 ### Shortcuts
 ```
 %userprofile%\.docker
 %userprofile%\AppData\Local\Docker
 %userprofile%\AppData\Local\Docker\log.txt
 ```
-***
+The use of Linux containers to deploy applications is called containerization. 
+* https://unix.stackexchange.com/questions/254956/what-is-the-difference-between-docker-lxd-and-lxc
+
+**An image** is an executable package that includes everything needed to run an application--the code, a runtime, libraries, environment variables, and configuration files.
+
+**A container** is a runtime instance of an image--what the image becomes in memory when executed (that is, an **image with state**, or a user process). You can see a list of your running containers with the command, docker ps, just as you would in Linux.
+
 ### Usage: docker COMMAND
 ***
 ```
