@@ -3,10 +3,13 @@ A registry is a **collection of repositories**, and a **repository is a collecti
 ```
 $ sudo docker login
 
-Login with your Docker ID to push and pull images from Docker Hub. If you don't have a Docker ID, head over to https://hub.docker.com to create one.
+Login with your Docker ID to push and pull images from Docker Hub. 
+If you don't have a Docker ID, head over to https://hub.docker.com to create one.
 Username: gggUserName
 Password: 
-WARNING! Your password will be stored unencrypted in /home/gggUser/.docker/config.json.
+WARNING! Your password will be stored unencrypted in 
+/home/gggUser/.docker/config.json.
+
 Configure a credential helper to remove this warning. See
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 
