@@ -15,5 +15,5 @@ https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 
 Login Succeeded
 ```
-The notation for associating a local image with a repository on a registry is **username/repository:tag**. **The tag is optional, but recommended**, since it is the mechanism that registries use to give Docker images a version. Give the repository and tag meaningful names for the context, such as get-started:part2. This puts the image in the get-started repository and tag it as part2.
+The notation for associating a local image with a repository on a registry is **username/repository:tag**. **The tag is optional, but recommended**, since it is the mechanism that registries use to give Docker images a version. Give the repository and tag meaningful names for the context, such as **get-started:part2**. This puts the image in the **get-started repository** and **tag it as part2**.
 
