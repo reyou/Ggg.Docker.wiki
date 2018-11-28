@@ -1,3 +1,6 @@
+**restart the docker service**  
+`$ sudo service docker restart`
+
 **List image and containers**  
 ```
 $ sudo docker image ls
