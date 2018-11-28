@@ -1,4 +1,9 @@
 ### docker build
+
+Sample: 
+```
+$sudo docker build -t friendlyhello .
+```
 ```
 Usage:	docker build [OPTIONS] PATH | URL | -
 
