@@ -1,3 +1,9 @@
+**Ports 2377 and 2376**
+
+Always run docker swarm init and docker swarm join with **port 2377** (the swarm management port), or no port at all and let it take the default.
+
+The machine IP addresses returned by docker-machine ls include **port 2376**, which is the Docker daemon port. **Do not use this port** or you may experience errors.
+
 **Enabling swarm mode instantly makes the current machine a swarm manager**. From then on, Docker runs the commands you execute on the swarm you’re managing, rather than just on the current machine.
 
 Here in part 4, you deploy this application onto a cluster, running it on **multiple machines**. Multi-container, multi-machine applications are made possible by joining multiple machines into a “Dockerized” cluster called a **swarm**.
