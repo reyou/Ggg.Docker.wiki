@@ -1,6 +1,11 @@
+Docker Engine is a client-server application with these major components:
+* A server which is a type of long-running program called a daemon process (the dockerd command).
+* A REST API which specifies interfaces that programs can use to talk to the daemon and instruct it what to do.
+* A command line interface (CLI) client (the docker command).
+
+![](https://docs.docker.com/engine/images/engine-components-flow.png)
+
 Together, this is creating a “source of truth” in your host’s physical filesystem for the Redis data. Without this, Redis would store its data in /data inside the container’s filesystem, which would get wiped out if that container were ever redeployed.
-
-
 
 ![](https://i.imgur.com/rQhwsh9.png)
 
