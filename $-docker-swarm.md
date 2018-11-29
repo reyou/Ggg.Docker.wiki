@@ -1,3 +1,8 @@
+* https://www.youtube.com/watch?v=sg9wNcdMhbU
+* https://docs.docker.com/engine/swarm/
+* https://thenewstack.io/kubernetes-vs-docker-swarm-whats-the-difference/
+* https://www.aquasec.com/wiki/display/containers/Docker+Swarm+101
+* https://platform9.com/blog/kubernetes-docker-swarm-compared/ 
 ```
 sudo docker swarm --help
 
