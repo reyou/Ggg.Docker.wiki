@@ -1,3 +1,7 @@
+#### Differences in development and production environments
+
+![](https://i.imgur.com/f07Qa0E.png)
+
 When you check a change into source control or create a pull request, use Docker Cloud or **another CI/CD pipeline to automatically build and tag a Docker image and test it**. Docker Cloud can also deploy tested apps straight into production.
 
 ***
