@@ -1,3 +1,10 @@
+https://docs.docker.com/develop/dev-best-practices
+
+**Avoid storing application data in your container’s writable layer** using storage drivers. This increases the size of your container and is less efficient from an I/O perspective than using volumes or bind mounts.
+Instead, **store data using volumes**.
+
+***
+
 When building images, **always tag them with useful tags which codify version information**, intended destination (**prod or test, for instance**), stability, or other information that is useful when deploying the application in different environments. **Do not rely on the automatically-created latest tag**.
 
 ***
