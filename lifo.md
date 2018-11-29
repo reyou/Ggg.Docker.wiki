@@ -1,3 +1,9 @@
+Together, this is creating a “source of truth” in your host’s physical filesystem for the Redis data. Without this, Redis would store its data in /data inside the container’s filesystem, which would get wiped out if that container were ever redeployed.
+
+
+
+![](https://i.imgur.com/rQhwsh9.png)
+
 Here in part 5, you reach the **top of the hierarchy of distributed applications: the stack**. A **stack is a group of interrelated services that share dependencies, and can be orchestrated and scaled together**. A single stack is capable of defining and coordinating the functionality of an entire application (though very complex applications may want to use multiple stacks).
 
 **Ports 2377 and 2376**
