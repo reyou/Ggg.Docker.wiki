@@ -22,3 +22,6 @@ Commands:
 
 Run 'docker swarm COMMAND --help' for more information on a command.
 ```
+**Enabling swarm mode instantly makes the current machine a swarm manager**. 
+From then on, Docker runs the commands you execute on the swarm you’re managing, rather than just on the current machine.
+
