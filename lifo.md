@@ -1,3 +1,5 @@
+Here in part 5, you reach the **top of the hierarchy of distributed applications: the stack**. A **stack is a group of interrelated services that share dependencies, and can be orchestrated and scaled together**. A single stack is capable of defining and coordinating the functionality of an entire application (though very complex applications may want to use multiple stacks).
+
 **Ports 2377 and 2376**
 
 Always run docker swarm init and docker swarm join with **port 2377** (the swarm management port), or no port at all and let it take the default.
