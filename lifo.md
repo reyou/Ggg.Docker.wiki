@@ -1,3 +1,7 @@
+When building images, **always tag them with useful tags which codify version information**, intended destination (**prod or test, for instance**), stability, or other information that is useful when deploying the application in different environments. **Do not rely on the automatically-created latest tag**.
+
+***
+
 Docker Engine uses **namespaces** such as the following on Linux:
 
 1. The pid namespace: Process isolation (PID: Process ID).
