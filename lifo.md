@@ -1,3 +1,5 @@
+A **single container running in a service is called a task**. Tasks are given unique IDs that numerically increment, up to the number of replicas you defined in docker-compose.yml. 
+
 A **docker-compose.yml** file is a YAML file that defines **how Docker containers should behave in production**.
 
 In a distributed application, different pieces of the app are called “services.” For example, if you imagine a video sharing site, it probably includes **a service for storing application data** in a database, a **service for video trans-coding in the background** after a user uploads something, **a service for the front-end**, and so on.
