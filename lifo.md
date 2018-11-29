@@ -1,3 +1,9 @@
+**Services allow you to scale containers across multiple Docker daemons**, which **all work together as a swarm** with multiple managers and workers. 
+
+**Each member of a swarm is a Docker daemon, and the daemons all communicate using the Docker API**. 
+
+A service allows you to define the desired state, such as the number of replicas of the service that must be available at any given time. **By default, the service is load-balanced across all worker nodes**. To the consumer, the Docker service appears to be a single application. 
+
 When you use the **docker pull** or **docker run** commands, the required images are pulled from your configured registry. When you use the docker push command, your image is pushed to your configured registry.
 
 A Docker registry stores Docker images. **Docker Hub and Docker Cloud are public registries** that anyone can use, and Docker is configured to look for images on **Docker Hub by default**. You can even run your own private registry. If you use Docker Datacenter (DDC), it includes Docker Trusted Registry (DTR).
