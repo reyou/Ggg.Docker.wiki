@@ -1,3 +1,7 @@
+Here in part 4, you deploy this application onto a cluster, running it on **multiple machines**. Multi-container, multi-machine applications are made possible by joining multiple machines into a “Dockerized” cluster called a **swarm**.
+
+A swarm is a **group of machines that are running Docker and joined into a cluster**. After that has happened, you continue to run the Docker commands you’re used to, but now they are executed on a cluster by a **swarm manager**. The machines in a swarm can be physical or virtual. After joining a swarm, they are referred to as nodes.
+
 A **single container running in a service is called a task**. Tasks are given unique IDs that numerically increment, up to the number of replicas you defined in docker-compose.yml. 
 
 A **docker-compose.yml** file is a YAML file that defines **how Docker containers should behave in production**.
