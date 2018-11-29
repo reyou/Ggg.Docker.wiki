@@ -1,3 +1,7 @@
+When you check a change into source control or create a pull request, use Docker Cloud or **another CI/CD pipeline to automatically build and tag a Docker image and test it**. Docker Cloud can also deploy tested apps straight into production.
+
+***
+
 https://docs.docker.com/develop/dev-best-practices
 
 **Avoid storing application data in your container’s writable layer** using storage drivers. This increases the size of your container and is less efficient from an I/O perspective than using volumes or bind mounts.
