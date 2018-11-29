@@ -1,3 +1,11 @@
+Docker Engine uses **namespaces** such as the following on Linux:
+
+1. The pid namespace: Process isolation (PID: Process ID).
+1. The net namespace: Managing network interfaces (NET: Networking).
+1. The ipc namespace: Managing access to IPC resources (IPC: InterProcess Communication).
+1. The mnt namespace: Managing filesystem mount points (MNT: Mount).
+1. The uts namespace: Isolating kernel and version identifiers. (UTS: Unix Timesharing System).
+
 **Services allow you to scale containers across multiple Docker daemons**, which **all work together as a swarm** with multiple managers and workers. 
 
 **Each member of a swarm is a Docker daemon, and the daemons all communicate using the Docker API**. 
