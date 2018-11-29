@@ -1,3 +1,5 @@
+**Enabling swarm mode instantly makes the current machine a swarm manager**. From then on, Docker runs the commands you execute on the swarm you’re managing, rather than just on the current machine.
+
 Here in part 4, you deploy this application onto a cluster, running it on **multiple machines**. Multi-container, multi-machine applications are made possible by joining multiple machines into a “Dockerized” cluster called a **swarm**.
 
 A swarm is a **group of machines that are running Docker and joined into a cluster**. After that has happened, you continue to run the Docker commands you’re used to, but now they are executed on a cluster by a **swarm manager**. The machines in a swarm can be physical or virtual. After joining a swarm, they are referred to as nodes.
