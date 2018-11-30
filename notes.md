@@ -1,4 +1,31 @@
+### add or copy
 
+For example:
+
+```
+COPY requirements.txt /tmp/
+RUN pip install --requirement /tmp/requirements.txt
+COPY . /tmp/
+```
+
+Results in fewer (smaller number) cache invalidations for the RUN step, than if you put the `COPY . /tmp/` before it.
+
+Because **image size matters**, using **ADD** to fetch packages from remote URLs is **strongly discouraged**; you should use **curl or wget instead**. That way you can delete the files you no longer need after they’ve been extracted and you don’t have to add another layer in your image. For example, you should **avoid doing things like**:
+
+```
+ADD http://example.com/big.tar.xz /usr/src/things/
+RUN tar -xJf /usr/src/things/big.tar.xz -C /usr/src/things
+RUN make -C /usr/src/things all
+```
+
+And instead, do something like:
+
+```
+RUN mkdir -p /usr/src/things \
+    && curl -SL http://example.com/big.tar.xz \
+    | tar -xJC /usr/src/things \
+    && make -C /usr/src/things all
+```
 
 #### Differences in development and production environments
 
