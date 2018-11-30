@@ -17,6 +17,8 @@ Login Succeeded
 ```
 The notation for associating a local image with a repository on a registry is **username/repository:tag**. **The tag is optional, but recommended**, since it is the mechanism that registries use to give Docker images a version. Give the repository and tag meaningful names for the context, such as **get-started:part2**. This puts the image in the **get-started repository** and **tag it as part2**.
 
+url: https://hub.docker.com/r/aozdemir/get-started/
+
 ```
 $ sudo docker login
 $ sudo docker tag friendlyhello aozdemir/get-started:part2
@@ -24,7 +26,6 @@ $ sudo docker tag friendlyhello aozdemir/get-started:part2
 Upload your tagged image to the repository:
 
 $ sudo docker push aozdemir/get-started:part2
-url: https://hub.docker.com/r/aozdemir/get-started/
 
 Pull and run the image from the remote repository
 
