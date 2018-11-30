@@ -31,3 +31,9 @@ Pull and run the image from the remote repository
 $ sudo docker run -p 4000:80 aozdemir/get-started:part2
 ```
 
+### sudo docker tag --help
+```
+Usage:	docker tag SOURCE_IMAGE[:TAG] TARGET_IMAGE[:TAG]
+
+Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
+```
