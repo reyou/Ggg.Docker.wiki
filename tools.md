@@ -9,12 +9,12 @@ DEPLOY PORTAINER
 Use the following Docker commands to deploy Portainer:  
 Note: the -v /var/run/docker.sock:/var/run/docker.sock option can be used in Linux environments only.
 ```
-$ docker volume create portainer_data
-$ docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer
+$ sudo docker volume create portainer_data
+$ sudo docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer
 ```
 ```
-$ docker ps -a
-$ docker start 9c1580bba716 (containerID)
+$ sudo docker ps -a
+$ sudo docker start 9c1580bba716 (containerID)
 ```
 You'll just need to access the port 9000 of the Docker engine where portainer is running using your browser.   
 Sample username password: `admin / password`.
