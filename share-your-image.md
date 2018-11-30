@@ -1,3 +1,5 @@
+https://hub.docker.com/r/aozdemir/get-started/
+
 A registry is a **collection of repositories**, and a **repository is a collection of images—sort of like a GitHub repository**, except the code is already built. An account on a registry can create many repositories. The docker CLI uses Docker’s public registry by default.
 
 ```
@@ -16,8 +18,6 @@ https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 Login Succeeded
 ```
 The notation for associating a local image with a repository on a registry is **username/repository:tag**. **The tag is optional, but recommended**, since it is the mechanism that registries use to give Docker images a version. Give the repository and tag meaningful names for the context, such as **get-started:part2**. This puts the image in the **get-started repository** and **tag it as part2**.
-
-https://hub.docker.com/r/aozdemir/get-started/  
 
 Here **friendlyhello** is updated image name on local. We will push this to remote.
 ```
