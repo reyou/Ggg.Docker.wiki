@@ -1,3 +1,7 @@
+### volume
+
+The VOLUME instruction should be used to expose any **database storage area**, configuration storage, or files/folders created by your docker container. You are **strongly encouraged to use VOLUME for any mutable** and/or user-serviceable parts of your image.
+
 ### cmd and entrypoint
 
 * https://medium.freecodecamp.org/docker-entrypoint-cmd-dockerfile-best-practices-abc591c30e21
