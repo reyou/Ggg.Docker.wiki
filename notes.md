@@ -6,6 +6,8 @@
 #### Use best practices
 Docker recommends **using ENTRYPOINT to set the image’s main command**, and then **using CMD as the default flags**. Here is an example Dockerfile that uses both instructions.
 
+When using ENTRYPOINT and CMD together **it's important that you always use the exec form of both instructions**. Trying to use the shell form, or **mixing-and-matching the shell and exec forms will almost never give you the result you want**.
+
 ```
 FROM ubuntu
 ENTRYPOINT ["top", "-b"]
