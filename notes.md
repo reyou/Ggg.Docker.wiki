@@ -16,6 +16,21 @@ Using this syntax, Docker will not use a command shell, which means that normal 
 ENTRYPOINT [ "sh", "-c", "echo $HOME" ]
 ```
 
+Below, once you run `$ sudo docker run gggimage`, then first **ENTRYPOINT** command will run, and then **CMD** will run.
+
+```
+COPY ./docker-entrypoint.sh /
+ENTRYPOINT ["/docker-entrypoint.sh"]
+CMD ["postgres"]
+```
+
+#### Overriding CMD
+You can override the commands specified by CMD when you run a container.
+
+`$ sudo docker run rails_app rails console`
+
+If the user specifies arguments to docker run, then they will override the default specified in CMD.
+
 ### add or copy
 
 For example:
