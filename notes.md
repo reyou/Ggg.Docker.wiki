@@ -2,7 +2,7 @@
 
 There can only be one CMD instruction in a Dockerfile. If you list more than one CMD, then only the **last CMD will take effect**.
 
-**Entrypoint** sets the command and parameters that will be executed first when a container is run.
+**Entrypoint** sets the command and parameters that will be executed first when a **container is run**.
 
 The **exec form** is where you specify commands and arguments as a JSON array. This means you need to use double quotes rather than single quotes. 
 
