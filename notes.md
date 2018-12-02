@@ -1,6 +1,7 @@
 ### cmd and entrypoint
 
 * https://medium.freecodecamp.org/docker-entrypoint-cmd-dockerfile-best-practices-abc591c30e21
+* https://blog.codeship.com/understanding-dockers-cmd-and-entrypoint-instructions/
 
 #### Use best practices
 Docker recommends **using ENTRYPOINT to set the image’s main command**, and then **using CMD as the default flags**. Here is an example Dockerfile that uses both instructions.
