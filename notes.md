@@ -1,5 +1,23 @@
 ### cmd and entrypoint
 
+* https://medium.freecodecamp.org/docker-entrypoint-cmd-dockerfile-best-practices-abc591c30e21
+
+#### Use best practices
+Docker recommends **using ENTRYPOINT to set the image’s main command**, and then **using CMD as the default flags**. Here is an example Dockerfile that uses both instructions.
+
+```
+FROM ubuntu
+ENTRYPOINT ["top", "-b"]
+CMD ["-c"]
+```
+
+Both CMD and ENTRYPOINT instructions define what command gets executed when running a container. There are few rules that describe how they interact.
+
+1. Dockerfiles should specify **at least one of CMD or ENTRYPOINT commands**.
+1. **ENTRYPOINT** should be defined when using the container as an **executable**.
+1. **CMD** should be used as a way of defining **default arguments for an ENTRYPOINT** command or for executing an **ad-hoc command** in a container.
+1. **CMD will be overridden** when running the container with alternative arguments.
+
 There can only be one CMD instruction in a Dockerfile. If you list more than one CMD, then only the **last CMD will take effect**.
 
 **Entrypoint** sets the command and parameters that will be executed first when a **container is run**.
