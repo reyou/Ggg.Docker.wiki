@@ -1,3 +1,18 @@
+### Create a base image
+* https://docs.docker.com/develop/develop-images/baseimages/
+While scratch appears in Docker’s repository on the hub, you can’t pull it, run it, or tag any image with the name scratch. Instead, you can refer to it in your Dockerfile. For example, to create a minimal container using scratch:
+
+```
+FROM scratch
+ADD hello /
+CMD ["/hello"]
+```
+
+you can build this Docker image using this docker build command:
+
+`$ sudo docker build --tag hello .`
+
+
 ### volume
 
 The VOLUME instruction should be used to expose any **database storage area**, configuration storage, or files/folders created by your docker container. You are **strongly encouraged to use VOLUME for any mutable** and/or user-serviceable parts of your image.
