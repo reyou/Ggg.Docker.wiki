@@ -27,6 +27,12 @@ Docker recommends **using ENTRYPOINT to set the image’s main command**, and th
 
 When using ENTRYPOINT and CMD together **it's important that you always use the exec form of both instructions**. Trying to use the shell form, or **mixing-and-matching the shell and exec forms will almost never give you the result you want**.
 
+The CMD instruction has three forms:
+
+1. CMD ["executable","param1","param2"] (exec form, this is the preferred form)
+1. CMD ["param1","param2"] (as default parameters to ENTRYPOINT)
+1. CMD command param1 param2 (shell form)
+
 ```
 FROM ubuntu
 ENTRYPOINT ["top", "-b"]
