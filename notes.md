@@ -43,6 +43,17 @@ you can build this Docker image using this docker build command:
 
 The VOLUME instruction should be used to expose any **database storage area**, configuration storage, or files/folders created by your docker container. You are **strongly encouraged to use VOLUME for any mutable** and/or user-serviceable parts of your image.
 
+This Dockerfile results in an image that causes docker run to create a new mount point at /myvol and copy the greeting file into the newly created volume.
+
+```
+FROM ubuntu
+RUN mkdir /myvol
+RUN echo "hello world" > /myvol/greeting
+VOLUME /myvol
+```
+
+![](https://i.imgur.com/apuLRJn.png)
+
 ### cmd and entrypoint
 
 * https://medium.freecodecamp.org/docker-entrypoint-cmd-dockerfile-best-practices-abc591c30e21
