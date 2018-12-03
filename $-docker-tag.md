@@ -18,4 +18,4 @@ $ docker tag mylocalimage mydockerusername/dotnetexample:core2
 This command just creates an alias (a reference) by the name of the TARGET_IMAGE that refers to the SOURCE_IMAGE. 
 That’s all it does. It’s like **assigning an existing image another name to refer to it**. Notice how the tag is specified as optional here as well, by the [:TAG] .
 
-
+Whenever an image is tagged without an explicit tag, it’s given the **latest** tag by default.
