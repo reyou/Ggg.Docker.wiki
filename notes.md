@@ -1,3 +1,19 @@
+### EXPOSE
+
+The EXPOSE instruction **does not actually publish the port**. It functions as a **type of documentation between the person who builds the image and the person who runs the container**, about which ports are intended to be published. To actually publish the port when running the container, use the -p flag on docker run to publish and map one or more ports, or the -P flag to publish all exposed ports and map them to high-order ports.
+
+By default, EXPOSE assumes TCP. You can also specify UDP:
+
+```
+EXPOSE 80/tcp
+EXPOSE 80/udp
+```
+
+Regardless of the EXPOSE settings, you can override them at runtime by using the -p flag. For example
+```
+$ docker run -p 80:80/tcp -p 80:80/udp ...
+```
+
 ### Docker RUN vs CMD vs ENTRYPOINT
 
 * http://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/
