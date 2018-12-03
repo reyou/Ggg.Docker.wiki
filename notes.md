@@ -105,6 +105,12 @@ If the user specifies arguments to docker run, then they will override the defau
 
 ### add or copy
 
+* https://nickjanetakis.com/blog/docker-tip-2-the-difference-between-copy-and-add-in-a-dockerile
+
+Sometimes you see COPY or ADD being used in a Dockerfile, **but 99% of the time you should be using COPY**, here's why.
+COPY and ADD are both Dockerfile instructions that serve similar purposes. They let you copy files from a specific location into a Docker image.
+
+
 For example:
 
 ```
