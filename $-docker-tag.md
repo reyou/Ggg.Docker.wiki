@@ -1,4 +1,12 @@
 * https://medium.freecodecamp.org/an-introduction-to-docker-tags-9b5395636c2a
+* https://container-solutions.com/tagging-docker-images-the-right-way/
+* https://medium.com/@mccode/the-misunderstood-docker-tag-latest-af3babfd6375
+
+> “**latest**” simply means “**the last build/tag that ran without a specific tag/version specified**”.
+
+> If you are shipping Docker images to a production environment, you should just ignore the latest tag. **Don’t use it. Don’t be tempted by it**. It’s easy to look at it and think that your deployment script should just pull “latest” and your build process will ensure that’s valid. It takes a lot of discipline to make that work. Just version your tags. Every time.
+
+
 
 When building an image, we use the following command:
 ```
