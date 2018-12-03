@@ -1,3 +1,11 @@
+### Docker RUN vs CMD vs ENTRYPOINT
+
+* http://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/
+
+1. RUN executes command(s) in a **new layer and creates a new image**. E.g., it is often used for installing software packages.
+1. CMD sets **default command and/or parameters**, which can be overwritten from command line when docker container runs.
+1. ENTRYPOINT configures a container that **will run as an executable**.
+
 ### Create a base image
 * https://docs.docker.com/develop/develop-images/baseimages/  
 While scratch appears in Docker’s repository on the hub, **you can’t pull it, run it, or tag any image with the name scratch**. Instead, you can refer to it in your Dockerfile. For example, to create a minimal container using scratch:
