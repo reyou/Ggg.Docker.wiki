@@ -201,3 +201,6 @@ Commands:
 Run 'docker volume COMMAND --help' for more information on a command.
 ```
 ***
+
+Docker runs instructions in a Dockerfile in order. A **Dockerfile must start with a `FROM` instruction**. The FROM instruction specifies the Base Image from which you are building. FROM may only be preceded by one or more ARG instructions, which declare arguments that are used in FROM lines in the Dockerfile.
+
