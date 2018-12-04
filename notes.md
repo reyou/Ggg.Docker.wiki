@@ -1,3 +1,25 @@
+### LABELS
+* https://docs.docker.com/compose/compose-file/#labels
+
+It’s **recommended** that you use **reverse-DNS notation** to prevent your labels from conflicting with those used by other software.
+
+```
+build:
+  context: .
+  labels:
+    com.example.description: "Accounting webapp"
+    com.example.department: "Finance"
+    com.example.label-with-empty-value: ""
+
+
+build:
+  context: .
+  labels:
+    - "com.example.description=Accounting webapp"
+    - "com.example.department=Finance"
+    - "com.example.label-with-empty-value"
+```
+
 ### HEALTHCHECK
 
 The HEALTHCHECK instruction has two forms:
