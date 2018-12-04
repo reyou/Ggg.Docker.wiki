@@ -1,3 +1,28 @@
+### Specifying durations
+
+Some configuration options, such as the interval and timeout sub-options for check, accept a duration as a string in a format that looks like this:
+```
+2.5s
+10s
+1m30s
+2h32m
+5h34m56s
+```
+
+The supported units are us, ms, s, m and h.
+
+### Specifying byte values
+
+Some configuration options, such as the shm_size sub-option for build, accept a byte value as a string in a format that looks like this:
+
+```
+2b
+1024kb
+2048k
+300m
+1gb
+```
+
 ### LABELS
 * https://docs.docker.com/compose/compose-file/#labels
 
