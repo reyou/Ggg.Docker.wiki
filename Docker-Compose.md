@@ -16,6 +16,14 @@ $ sudo chmod +x /usr/local/bin/docker-compose
 $ sudo docker-compose --version
 ```
 
+### usage
+
+**Yaml is a superset of json so any JSON file should be valid Yaml**. To use a JSON file with Compose, specify the filename to use, for example:
+
+```
+$ sudo docker-compose -f docker-compose.json up
+```
+
 Compose is a tool for defining and running multi-container Docker applications. 
 With Compose, you use a YAML file to configure your application’s services. 
 Then, with a single command, you create and start all the services from your configuration. 
