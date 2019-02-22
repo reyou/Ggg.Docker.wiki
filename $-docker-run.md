@@ -1,3 +1,12 @@
+* Title:	| Docker Documentation
+  * Url:	https://docs.docker.com/engine/reference/run/
+
+### Examples
+```
+$ docker run -a stdin -a stdout -i -t ubuntu /bin/bash
+```
+* * * 
+
 * https://medium.com/the-code-review/top-10-docker-run-command-options-you-cant-live-without-a-reference-d256834e86c1
 
 ### The docker run CLI command
