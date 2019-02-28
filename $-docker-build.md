@@ -1,5 +1,7 @@
 ### docker build
 
+Build an image from a Dockerfile
+
 * Title:	docker build | Docker Documentation
   * Url:	https://docs.docker.com/engine/reference/commandline/build/
 
