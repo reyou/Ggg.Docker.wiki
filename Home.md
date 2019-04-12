@@ -1,3 +1,10 @@
+### Title:	SSH into a container - DevTools CLI Documentation
+  * Url:	http://phase2.github.io/devtools/common-tasks/ssh-into-a-container/
+
+```
+$ docker exec -it <container name> /bin/bash
+```
+
 ### Tutorials
 * Introduction to Microservices, Docker, and Kubernetes
   * https://www.youtube.com/watch?v=1xo-0gCVhTU 
